@@ -56,3 +56,11 @@ Projeto desenvolvido para fins de estudo e prática de desenvolvimento
 web. Os personagens e elementos relacionados a *Tokyo Revengers*
 pertencem aos seus respectivos criadores e detentores dos direitos
 autorais.
+
+## Créditos e direitos autorais
+
+Este é um projeto independente, desenvolvido para fins educacionais e de estudo de desenvolvimento web.
+
+Tokyo Revengers, seus personagens, nomes, imagens e demais elementos relacionados pertencem aos seus respectivos criadores e detentores dos direitos autorais.
+
+Este projeto não possui vínculo, parceria ou associação oficial com os responsáveis pela obra.
