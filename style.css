@@ -1,0 +1,220 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #290a0a;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+button {
+    font-family: 'Poppins';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+p {
+    opacity: 0.8;
+    font-size: 11px;
+}
+
+a {
+    color: #e4b60e;
+    opacity: 0.8;
+    transition: all 0.3s;
+    text-decoration: none;
+
+    &:hover {
+        opacity: 1;
+    }
+}
+
+header {
+    width: 100%;
+    display: flex;
+    padding: 4%;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 99;
+
+
+    ul {
+        display: flex;
+        list-style: none;
+        gap: 24px;
+        background-color: #1e1d1d;
+        border-radius: 8px;
+        color: #e4b60e;
+        padding: 5px 16px;
+        backdrop-filter: blur(20px);
+    }
+}
+
+.logo {
+    width: 60px;
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 4%;
+}
+
+.section1 {
+    background-image: url(assets/images/fundo/sec1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+
+    h2 {
+        font-size: 14vw;
+        color: #320e0151;
+
+    }
+
+}
+
+.conteudoPrincipal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+    h1 {
+        text-align: center;
+        color: #e4b60e;
+        font-size: 40px;
+        font-weight: 800;
+    }
+
+    .divBotoes {
+        display: flex;
+        gap: 20px;
+        margin-top: 20px;
+
+    }
+
+}
+
+.botaoPrimario {
+    background-color: #ffffff;
+    padding: 6px 6px 6px 20px;
+    gap: 12px;
+
+    img {
+        width: 44px;
+    }
+}
+
+.botaoSecundario {
+    background-color: #f6f6f630;
+    padding: 16px;
+    color: #ffffff;
+
+}
+
+.tituloSecao {
+    font-size: 52px;
+    font-weight: 500;
+
+}
+
+.section2 {
+    align-items: center;
+    background: linear-gradient(#000000 5%, #430f0f 80%, #510e0e 100%);
+}
+
+.divCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    margin: 40px 0px 120px;
+    gap: 24px;
+}
+
+.card {
+    
+    padding: 32px 20px;
+
+    h3 {
+        font-size: 24px;
+        font-weight: 500;
+        margin: 20px 0px 4px;
+    }
+}
+
+.branco {
+    background-color: #ff000029;
+    border-radius: 20px;
+
+}
+
+.divImagens {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0px 80px;
+    gap: 20px .5%;  
+
+    .membroCard {
+        width: 24.5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        img {
+            width: 100%;
+            filter: saturate(0);
+            transition: filter 0.3s;
+        }
+
+        p {
+            margin-top: 8px; 
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+            color: #ffffff;
+            transition: color 0.3s, opacity 0.3s;
+        }
+
+        &:hover {
+            img {
+                filter: saturate(1);
+            }
+
+            p {
+                color: #e4b60e;
+                opacity: 1;
+            }
+        }
+    }
+}
+
+.pMembros{
+    color: #e79e0d;
+    margin-top: 40px;
+    font-weight: 600;
+
+}
